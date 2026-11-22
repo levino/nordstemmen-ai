@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-201"
+  ],
+  "created": "2026-11-20T13:00:11+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZX7qkhuCfG-nFOmdHfP4d_8",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5971",
+  "reference": "DS 112/2026",
+  "name": "Zuwendung zur Förderung der wohnortnahen Versorgung älter werdender Menschen im Landkreis Hildesheim",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-11-26",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46154",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Zuwendung zur Förderung der wohnortnahen Versorgung älter werdender Menschen im Landkreis Hildesheim)",
+    "mimeType": "application/pdf",
+    "date": "2026-11-26",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZR68Tu54dEOD156jBwtcqLwmnu3EauZFKvp4YkXiOz4h/Beschlussvorlage_DS_112-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZR68Tu54dEOD156jBwtcqLwmnu3EauZFKvp4YkXiOz4h/Beschlussvorlage_DS_112-2026.pdf",
+    "created": "2026-11-20T13:00:11+01:00",
+    "modified": "2026-11-20T13:00:11+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8004",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 1)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZevJW5wcXXjDHw82uu3MaoN6eGV1FvbcjnskFS_sSmwj/Anlage_1.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZevJW5wcXXjDHw82uu3MaoN6eGV1FvbcjnskFS_sSmwj/Anlage_1.pdf",
+      "created": "2026-11-20T13:00:11+01:00",
+      "modified": "2026-11-20T13:00:11+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8005",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 2)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZcqZFsBv0sOJj2gi2f_RRl2m8NZzmThFCK3ElBY4dvZ4/Anlage_2.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZcqZFsBv0sOJj2gi2f_RRl2m8NZzmThFCK3ElBY4dvZ4/Anlage_2.pdf",
+      "created": "2026-11-20T13:00:11+01:00",
+      "modified": "2026-11-20T13:00:11+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8999",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25517",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5980",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-45"
+      ],
+      "created": "2026-11-10T10:07:51+01:00",
+      "modified": "2026-11-10T10:07:51+01:00"
+    }
+  ],
+  "modified": "2026-11-20T13:00:11+01:00"
+}

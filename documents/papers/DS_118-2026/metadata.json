@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-201"
+  ],
+  "created": "2026-11-19T19:00:01+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZdSHrsG0wlQHvg1iWdPEoEw",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5977",
+  "reference": "DS 118/2026",
+  "name": "Zulassung 3-Zügigkeit GS Barnten Schuljahr 2027/2028",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-11-26",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46212",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Zulassung 3-Zügigkeit GS Barnten Schuljahr 2027/2028)",
+    "mimeType": "application/pdf",
+    "date": "2026-11-26",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZec_wATjhwSQw1RjdJ4QiVBHRTr2F1IO9pDgkxPNg0Gz/Beschlussvorlage_DS_118-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZec_wATjhwSQw1RjdJ4QiVBHRTr2F1IO9pDgkxPNg0Gz/Beschlussvorlage_DS_118-2026.pdf",
+    "created": "2026-11-19T19:00:01+01:00",
+    "modified": "2026-11-19T19:00:01+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8023",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Microsoft Word - 260901 TSH 26-12902 Gemeinde Nordstemmen BV Klassenraum - Mietangebot.docm)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZZiIubt8ilvHKAW8PNwidQgkyHT3uR9TxOCE8FUL79Il/Microsoft_Word_-_260901_TSH_26-12902_Gemeinde_Nordstemmen_BV_Klassenraum_-_Mietangebot.docm.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZZiIubt8ilvHKAW8PNwidQgkyHT3uR9TxOCE8FUL79Il/Microsoft_Word_-_260901_TSH_26-12902_Gemeinde_Nordstemmen_BV_Klassenraum_-_Mietangebot.docm.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8024",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (A4-quer)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZVz8lyKh_z7o-5M7RuH4lDivaKXWcl6vRH8x04nEp59N/A4-quer.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZVz8lyKh_z7o-5M7RuH4lDivaKXWcl6vRH8x04nEp59N/A4-quer.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/9009",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25539",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5980",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-45"
+      ],
+      "created": "2026-11-12T17:33:10+01:00",
+      "modified": "2026-11-12T17:33:10+01:00"
+    }
+  ],
+  "modified": "2026-11-19T19:00:01+01:00"
+}

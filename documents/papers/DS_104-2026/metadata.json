@@ -1,0 +1,54 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-202"
+  ],
+  "created": "2026-11-19T19:00:01+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZdaWNa1GyVqssoRGoi5aA78",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5962",
+  "reference": "DS 104/2026",
+  "name": "Haushalt 2027 und Investitionsprogramm 2028 - 2030;\nTeilhaushalt für die Produktbereiche Schule, Bildung, Jugend, Soziales, Kultur und\nSenioren",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-11-26",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46064",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Haushalt 2027 und Investitionsprogramm 2028 - 2030;\nTeilhaushalt für die Produktbereiche Schule, Bildung, Jugend, Soziales, Kultur und\nSenioren)",
+    "mimeType": "application/pdf",
+    "date": "2026-11-26",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZXr-F4AReFIJPA2K3LNpZcvR66Pof5yvMsLzkRLNPY0n/Beschlussvorlage_DS_104-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZXr-F4AReFIJPA2K3LNpZcvR66Pof5yvMsLzkRLNPY0n/Beschlussvorlage_DS_104-2026.pdf",
+    "created": "2026-11-19T19:00:01+01:00",
+    "modified": "2026-11-19T19:00:01+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8036",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 1 Teilergebnishaushalt 2027)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZaoSV5XWgsarK0a33Bo7e2jRxXmc7DstsBLpAnvV5ehW/Anlage_1_Teilergebnishaushalt_2027.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZaoSV5XWgsarK0a33Bo7e2jRxXmc7DstsBLpAnvV5ehW/Anlage_1_Teilergebnishaushalt_2027.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8991",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25515",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5980",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-45"
+      ],
+      "created": "2026-11-09T14:05:30+01:00",
+      "modified": "2026-11-09T14:05:30+01:00"
+    }
+  ],
+  "modified": "2026-11-19T19:00:01+01:00"
+}

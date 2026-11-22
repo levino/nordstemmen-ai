@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-201"
+  ],
+  "created": "2026-11-12T19:00:20+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZaet-L1zjiDPM93tR6H9KgU",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5958",
+  "reference": "DS 102/2026",
+  "name": "Reaktivierung Kreisschulbaukasse",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-11-26",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46041",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Reaktivierung Kreisschulbaukasse)",
+    "mimeType": "application/pdf",
+    "date": "2026-11-26",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZUdA7vRIgm79GGjnBF-nfqvleUUrd7RDwK6if8AhuzXx/Beschlussvorlage_DS_102-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZUdA7vRIgm79GGjnBF-nfqvleUUrd7RDwK6if8AhuzXx/Beschlussvorlage_DS_102-2026.pdf",
+    "created": "2026-11-12T19:00:20+01:00",
+    "modified": "2026-11-12T19:00:20+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-7995",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (MFP-061-20201029102431)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZbJlWiMdyv0_xh4WNbLHM4a2JLmzSCWFlM-8DejNoDcj/MFP-061-20201029102431.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZbJlWiMdyv0_xh4WNbLHM4a2JLmzSCWFlM-8DejNoDcj/MFP-061-20201029102431.pdf",
+      "created": "2026-11-12T19:00:20+01:00",
+      "modified": "2026-11-12T19:00:20+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-7996",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Vorlage 1183 - Kreisschulbaukasse)",
+      "mimeType": "application/pdf",
+      "date": "2026-11-26",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZdFjWRR8FvBfvKO4TZilDBfnor3W43_sxrq6DmvUEIJ7/Vorlage_1183_-_Kreisschulbaukasse.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZdFjWRR8FvBfvKO4TZilDBfnor3W43_sxrq6DmvUEIJ7/Vorlage_1183_-_Kreisschulbaukasse.pdf",
+      "created": "2026-11-12T19:00:20+01:00",
+      "modified": "2026-11-12T19:00:20+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8993",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25514",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5980",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-45"
+      ],
+      "created": "2026-11-09T14:10:31+01:00",
+      "modified": "2026-11-09T14:10:31+01:00"
+    }
+  ],
+  "modified": "2026-11-12T19:00:20+01:00"
+}
