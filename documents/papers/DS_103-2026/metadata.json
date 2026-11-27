@@ -1,0 +1,54 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-203"
+  ],
+  "created": "2026-11-19T19:00:01+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZarnqbgVVOTmdsAuGALdE-k",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5959",
+  "reference": "DS 103/2026",
+  "name": "Bebauungsplan Nr. 0133 „Das Nordfeld - Biogasanlage Zuckerfabrik“,\nOrtschaft Nordstemmen\n- Aufstellungsbeschluss gemäß § 2 Absatz 1 Baugesetzbuch (BauGB)",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-12-01",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46047",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Bebauungsplan Nr. 0133 „Das Nordfeld - Biogasanlage Zuckerfabrik“,\nOrtschaft Nordstemmen\n- Aufstellungsbeschluss gemäß § 2 Absatz 1 Baugesetzbuch (BauGB))",
+    "mimeType": "application/pdf",
+    "date": "2026-12-01",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZfvuhCOH05YIe5n2ssPcDk34kPnb2FQ1JyWUyBtuiqXu/Beschlussvorlage_DS_103-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZfvuhCOH05YIe5n2ssPcDk34kPnb2FQ1JyWUyBtuiqXu/Beschlussvorlage_DS_103-2026.pdf",
+    "created": "2026-11-19T19:00:01+01:00",
+    "modified": "2026-11-19T19:00:01+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8032",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 1 zu DS 103/2026)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-01",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZSdh1pPmF5vMZnA7VUtjTORh6hiUQ-hhWmUJZ9jnsdAT/Anlage_1_zu_DS_103-2026.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZSdh1pPmF5vMZnA7VUtjTORh6hiUQ-hhWmUJZ9jnsdAT/Anlage_1_zu_DS_103-2026.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8977",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25428",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5864",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-40"
+      ],
+      "created": "2026-11-04T11:36:05+01:00",
+      "modified": "2026-11-04T11:36:05+01:00"
+    }
+  ],
+  "modified": "2026-11-19T19:00:01+01:00"
+}
