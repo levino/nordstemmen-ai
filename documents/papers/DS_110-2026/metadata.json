@@ -1,0 +1,40 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-201"
+  ],
+  "created": "2026-11-19T13:00:29+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZV8RAr2FVGuBaCwIeJXxIUc",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5969",
+  "reference": "DS 110/2026",
+  "name": "Ausbau der integrativen Kindertagesbetreuung in der Gemeinde Nordstemmen",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-12-03",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46142",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Ausbau der integrativen Kindertagesbetreuung in der Gemeinde Nordstemmen)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-03",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZQCNGlHNZSPZ_EP0ugpDrFKkUyIQSIzrUew_dWoty8_e/Beschlussvorlage_DS_110-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZQCNGlHNZSPZ_EP0ugpDrFKkUyIQSIzrUew_dWoty8_e/Beschlussvorlage_DS_110-2026.pdf",
+    "created": "2026-11-19T13:00:29+01:00",
+    "modified": "2026-11-19T13:00:29+01:00"
+  },
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8994",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25499",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5868",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-42"
+      ],
+      "created": "2026-11-10T08:01:03+01:00",
+      "modified": "2026-11-10T08:01:03+01:00"
+    }
+  ],
+  "modified": "2026-11-19T13:00:29+01:00"
+}

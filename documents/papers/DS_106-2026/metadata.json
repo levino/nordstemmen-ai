@@ -1,0 +1,54 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-202"
+  ],
+  "created": "2026-11-25T19:00:02+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZXOZdMAO6TO2qo23UQq189c",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5964",
+  "reference": "DS 106/2026",
+  "name": "Haushalt 2027 und Investitionsprogramm 2028 - 2030;\nTeilhaushalt für die Produktbereiche Tagespflege, Tageseinrichtungen für Kinder und wirtschaftliche Jugendhilfe",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-12-03",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46072",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Haushalt 2027 und Investitionsprogramm 2028 - 2030;\nTeilhaushalt für die Produktbereiche Tagespflege, Tageseinrichtungen für Kinder und wirtschaftliche Jugendhilfe)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-03",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZWGiu67iO2OLGTzkUoucAs2qVxXsouX6uuUw6g8vaVlY/Beschlussvorlage_DS_106-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZWGiu67iO2OLGTzkUoucAs2qVxXsouX6uuUw6g8vaVlY/Beschlussvorlage_DS_106-2026.pdf",
+    "created": "2026-11-25T19:00:02+01:00",
+    "modified": "2026-11-26T08:13:07+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8058",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 1  Deckungskreis Bauunterhaltung)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-03",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZSRZlv0KCDj-P7y3IA2Pq5M-ESfeP5Bm9JfzNTE3UjH8/Anlage_1__Deckungskreis_Bauunterhaltung.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZSRZlv0KCDj-P7y3IA2Pq5M-ESfeP5Bm9JfzNTE3UjH8/Anlage_1__Deckungskreis_Bauunterhaltung.pdf",
+      "created": "2026-11-25T19:00:02+01:00",
+      "modified": "2026-11-25T19:00:02+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8983",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25498",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5868",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-42"
+      ],
+      "created": "2026-11-05T14:33:55+01:00",
+      "modified": "2026-11-05T14:33:55+01:00"
+    }
+  ],
+  "modified": "2026-11-26T08:13:07+01:00"
+}
