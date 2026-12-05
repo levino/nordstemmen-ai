@@ -1,0 +1,65 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-201"
+  ],
+  "created": "2026-11-23T13:00:07+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZe70wHqR0ErK72YEZSbhabw",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5987",
+  "reference": "AT 11/2026",
+  "name": "Antrag der Fraktion Bündnis 90/Die Grünen: Ergänzung der Beschlussvorlage DS 110/2026 - Ausbau der integrativen Kindertagesbetreuung",
+  "paperType": "Antrag",
+  "date": "2026-12-03",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46393",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Antrag (Antrag der Fraktion Bündnis 90/Die Grünen: Ergänzung der Beschlussvorlage DS 110/2026 - Ausbau der integrativen Kindertagesbetreuung)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-03",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZZG5fVmPELg4Ywesn788UQMXZ_eyD8PLkOPAmqrtj3qa/Antrag_AT_11-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZZG5fVmPELg4Ywesn788UQMXZ_eyD8PLkOPAmqrtj3qa/Antrag_AT_11-2026.pdf",
+    "created": "2026-11-23T13:00:07+01:00",
+    "modified": "2026-11-23T13:00:07+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8048",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Eingangsbestätigung BM Antrag B90_Grüne)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-03",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZXAA9VCKM21F0xVneVkYHwTVAdd7TgKXNB3zQpcOV-dR/Eingangsbestaetigung_BM_Antrag_B90_Gruene.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZXAA9VCKM21F0xVneVkYHwTVAdd7TgKXNB3zQpcOV-dR/Eingangsbestaetigung_BM_Antrag_B90_Gruene.pdf",
+      "created": "2026-11-23T13:00:07+01:00",
+      "modified": "2026-11-23T13:00:07+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8041",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Aenderungsantrag_DS_110-2026_)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-03",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZSuv3qE1hv04zLFmG1-m_F39bvOXmiJgPU4K3s6mlI6o/Aenderungsantrag_DS_110-2026_.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZSuv3qE1hv04zLFmG1-m_F39bvOXmiJgPU4K3s6mlI6o/Aenderungsantrag_DS_110-2026_.pdf",
+      "created": "2026-11-23T13:00:07+01:00",
+      "modified": "2026-11-23T13:00:07+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/9030",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5868",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-42"
+      ],
+      "created": "2026-11-23T07:29:35+01:00",
+      "modified": "2026-11-23T07:29:35+01:00"
+    }
+  ],
+  "modified": "2026-11-23T13:00:07+01:00"
+}

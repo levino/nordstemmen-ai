@@ -1,0 +1,18 @@
+{
+  "file_hash": "ad66c250a311c34ce4656267df7d29f3dfde943f8f6af5653b90c711975fc652",
+  "filename": "Anlage_3.pdf",
+  "pages": [
+    {
+      "page": 1,
+      "text": "[Übersichtskarte der Gemeinde Nordstemmen mit Darstellung der Schülerströme und Schülerzahlen aus den einzelnen Ortschaften nach Adensen sowie Kennzeichnung von \"sonstige\"]\n\nStand: 30.09.2026\n\n| Klasse | Schüleranzahl | Adensen | Hallerburg | Barnten | Burgstemmen | Gr. Escherde | Heyersum | Kl. Escherde | Mahlerten | Nordstemmen | Rössing | Sonstige |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | 18 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 14 |\n| 2 | 23 | 6 | 0 | 0 | 1 | 0 | 1 | 0 | 2 | 3 | 0 | 10 |\n| 3 | 23 | 2 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 4 | 0 | 14 |\n| 4 | 19 | 2 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 15 |\n| **Gesamt:** | **83** | **11** | **2** | **0** | **2** | **0** | **4** | **0** | **3** | **8** | **0** | **53** |\n\nSonstige: Coppenbrügge (2), Elze (10), Sorsum (1), Wülfingen (1), Giesen (2), Gronau (1), Hemmingen (1), Pattensen (6), Schulenburg (9), Sarstedt (3), Springe (5), Alferde (5), Alvesrode (4), Eldagsen (2), Völksen (1)"
+    }
+  ],
+  "full_text": "[Übersichtskarte der Gemeinde Nordstemmen mit Darstellung der Schülerströme und Schülerzahlen aus den einzelnen Ortschaften nach Adensen sowie Kennzeichnung von \"sonstige\"]\n\nStand: 30.09.2026\n\n| Klasse | Schüleranzahl | Adensen | Hallerburg | Barnten | Burgstemmen | Gr. Escherde | Heyersum | Kl. Escherde | Mahlerten | Nordstemmen | Rössing | Sonstige |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| 1 | 18 | 1 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 14 |\n| 2 | 23 | 6 | 0 | 0 | 1 | 0 | 1 | 0 | 2 | 3 | 0 | 10 |\n| 3 | 23 | 2 | 1 | 0 | 0 | 0 | 1 | 0 | 1 | 4 | 0 | 14 |\n| 4 | 19 | 2 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 15 |\n| **Gesamt:** | **83** | **11** | **2** | **0** | **2** | **0** | **4** | **0** | **3** | **8** | **0** | **53** |\n\nSonstige: Coppenbrügge (2), Elze (10), Sorsum (1), Wülfingen (1), Giesen (2), Gronau (1), Hemmingen (1), Pattensen (6), Schulenburg (9), Sarstedt (3), Springe (5), Alferde (5), Alvesrode (4), Eldagsen (2), Völksen (1)",
+  "extraction": {
+    "model": "gemini-3.8-flash",
+    "prompt": "page-level OCR",
+    "extracted_at": "2026-12-05T06:14:57.235Z",
+    "total_input_tokens": 875,
+    "total_output_tokens": 469
+  }
+}

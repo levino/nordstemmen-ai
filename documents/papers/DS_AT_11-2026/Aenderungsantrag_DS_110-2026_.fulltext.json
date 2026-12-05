@@ -1,0 +1,18 @@
+{
+  "file_hash": "bbce2dd1c9949139f97bc054e9c9810f3b5c42ef006a4fadd791e30eada2a2b9",
+  "filename": "Aenderungsantrag_DS_110-2026_.pdf",
+  "pages": [
+    {
+      "page": 2,
+      "text": "Mit freundlichen Grüßen\n\nKarin Krügeler  \nBündnis 90/Die Grünen Nordstemmen  \n\n[Unterschrift]"
+    }
+  ],
+  "full_text": "Mit freundlichen Grüßen\n\nKarin Krügeler  \nBündnis 90/Die Grünen Nordstemmen  \n\n[Unterschrift]",
+  "extraction": {
+    "model": "gemini-3.8-flash",
+    "prompt": "page-level OCR",
+    "extracted_at": "2026-12-05T06:14:41.509Z",
+    "total_input_tokens": 1383,
+    "total_output_tokens": 649
+  }
+}
