@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-200"
+  ],
+  "created": "2026-11-30T10:31:37+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZRxmSpsWl23r-xP0_CoCXro",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5991",
+  "reference": "AT 12/2026",
+  "name": "Antrag der Fraktion CDU: Überprüfung des Raumprogramms für die Erweiterung der Grundschule Asternschule",
+  "paperType": "Antrag",
+  "date": "2026-12-15",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46471",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Antrag (Antrag der Fraktion CDU: Überprüfung des Raumprogramms für die Erweiterung der Grundschule Asternschule)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-15",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZX313b-QTNk4jnCESArFTu_411ehJ0QHcOukvNLlvtbe/Antrag_AT_12-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZX313b-QTNk4jnCESArFTu_411ehJ0QHcOukvNLlvtbe/Antrag_AT_12-2026.pdf",
+    "created": "2026-11-30T10:31:37+01:00",
+    "modified": "2026-11-30T19:00:16+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8059",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Antrag)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZSQHO7WE26gsQ14mTnOVPdRmy62fMLPjLU74Zxt-bUby/Antrag.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZSQHO7WE26gsQ14mTnOVPdRmy62fMLPjLU74Zxt-bUby/Antrag.pdf",
+      "created": "2026-11-30T10:31:37+01:00",
+      "modified": "2026-11-30T10:31:37+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8065",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Eingangsbestätigung)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZVafAvxOJrqu5CySMjlP1rEdsxY83I0t_JkfkU1fIqWV/Eingangsbestaetigung.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZVafAvxOJrqu5CySMjlP1rEdsxY83I0t_JkfkU1fIqWV/Eingangsbestaetigung.pdf",
+      "created": "2026-11-30T10:31:37+01:00",
+      "modified": "2026-11-30T10:31:37+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/9037",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25611",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5788",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-1"
+      ],
+      "created": "2026-11-26T11:36:22+01:00",
+      "modified": "2026-11-26T11:36:22+01:00"
+    }
+  ],
+  "modified": "2026-11-30T19:00:16+01:00"
+}

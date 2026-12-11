@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-200"
+  ],
+  "created": "2026-11-18T13:00:25+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZcaonvoc-WQ47ewSTETbvJU",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5979",
+  "reference": "AT 8/2026",
+  "name": "Antrag der Fraktion Bündnis 90/Die Grünen: Änderung der Geschäftsordnung",
+  "paperType": "Antrag",
+  "date": "2026-12-15",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46285",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Antrag (Antrag der Fraktion Bündnis 90/Die Grünen: Änderung der Geschäftsordnung)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-15",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZUe8TKPDoqUSOV5P88ar8W-KZUEhJNr_CHr4IXG6t5kb/Antrag_AT_8-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZUe8TKPDoqUSOV5P88ar8W-KZUEhJNr_CHr4IXG6t5kb/Antrag_AT_8-2026.pdf",
+    "created": "2026-11-18T13:00:25+01:00",
+    "modified": "2026-11-18T13:00:25+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8027",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Eingangsbestätigung)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZbHYcuftZS4i6dQIMWFlRWrkNRYBrCthWjoEUdqkV2MZ/Eingangsbestaetigung.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZbHYcuftZS4i6dQIMWFlRWrkNRYBrCthWjoEUdqkV2MZ/Eingangsbestaetigung.pdf",
+      "created": "2026-11-18T13:00:25+01:00",
+      "modified": "2026-11-18T13:00:25+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8025",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Antrag Grüne Änderung Geschäftsordnung)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZZorbkDOliBSZen4JpKy4TfzVjQdr4ivPNqfMR1zjxxr/Antrag_Gruene_Aenderung_Gescha--ftsordnung.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZZorbkDOliBSZen4JpKy4TfzVjQdr4ivPNqfMR1zjxxr/Antrag_Gruene_Aenderung_Gescha--ftsordnung.pdf",
+      "created": "2026-11-18T13:00:25+01:00",
+      "modified": "2026-11-18T13:00:25+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/9013",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25612",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5788",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-1"
+      ],
+      "created": "2026-11-17T14:37:00+01:00",
+      "modified": "2026-11-17T14:37:00+01:00"
+    }
+  ],
+  "modified": "2026-11-18T13:00:25+01:00"
+}

@@ -1,0 +1,54 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-200"
+  ],
+  "created": "2026-11-12T19:00:20+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZduSmwPwjDhfu0b7iskhq2Q",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5966",
+  "reference": "DS 108/2026",
+  "name": "Annahme einer Sachzuwendung für die Ortsfeuerwehr Groß Escherde",
+  "paperType": "Beschlussvorlage",
+  "date": "2026-12-15",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46093",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Beschlussvorlage (Annahme einer Sachzuwendung für die Ortsfeuerwehr Groß Escherde)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-15",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZf7oqRnq8V6EuGY7RHpudHuJ0XPDdlnrx7IlMzJxTs92/Beschlussvorlage_DS_108-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZf7oqRnq8V6EuGY7RHpudHuJ0XPDdlnrx7IlMzJxTs92/Beschlussvorlage_DS_108-2026.pdf",
+    "created": "2026-11-12T19:00:20+01:00",
+    "modified": "2026-11-12T19:00:20+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8003",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Beschlussvorlage (Anlage 1 zu DS 108-2026)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZYrARaMc4tO79HxEwfpV7NjrSK4zdleNmOO1aj3mB1lI/Anlage_1_zu_DS_108-2026.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZYrARaMc4tO79HxEwfpV7NjrSK4zdleNmOO1aj3mB1lI/Anlage_1_zu_DS_108-2026.pdf",
+      "created": "2026-11-12T19:00:20+01:00",
+      "modified": "2026-11-12T19:00:20+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/8986",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25511",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5788",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-1"
+      ],
+      "created": "2026-11-07T17:24:40+01:00",
+      "modified": "2026-11-07T17:24:40+01:00"
+    }
+  ],
+  "modified": "2026-11-12T19:00:20+01:00"
+}

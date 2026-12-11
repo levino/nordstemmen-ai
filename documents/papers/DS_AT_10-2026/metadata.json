@@ -1,0 +1,66 @@
+{
+  "type": "https://schema.oparl.org/1.1/Paper",
+  "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+  "underDirectionOf": [
+    "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/3-200"
+  ],
+  "created": "2026-11-19T19:00:01+01:00",
+  "web": "https://nordstemmen.ratsinfomanagement.net/vorgang/?__=UGhVM0hpd2NXNFdFcExjZVx9RZbhLlewXg7TvDsFU3k",
+  "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/paper/5984",
+  "reference": "AT 10/2026",
+  "name": "Überarbeitung des Haushaltsentwurfes 2027 und Vorlage eines kommunalen Sanierungs- und Haushaltssicherungskonzeptes gemäß § 110 Abs. 8 NKomVG",
+  "paperType": "Antrag",
+  "date": "2026-12-15",
+  "mainFile": {
+    "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/1-46354",
+    "type": "https://schema.oparl.org/1.1/File",
+    "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+    "name": "Antrag (Überarbeitung des Haushaltsentwurfes 2027 und Vorlage eines kommunalen Sanierungs- und Haushaltssicherungskonzeptes gemäß § 110 Abs. 8 NKomVG)",
+    "mimeType": "application/pdf",
+    "date": "2026-12-15",
+    "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZVmCJBsFx7nHO_phhVE8ocx8Fgvq-sX7L0ypupgeqbWC/Antrag_AT_10-2026.pdf",
+    "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZVmCJBsFx7nHO_phhVE8ocx8Fgvq-sX7L0ypupgeqbWC/Antrag_AT_10-2026.pdf",
+    "created": "2026-11-19T19:00:01+01:00",
+    "modified": "2026-11-19T19:00:01+01:00"
+  },
+  "auxiliaryFile": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8038",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Eingangsbestätigung Bürgermeisterin)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZZL-8-yoBKpwtpZBCLfnep-dOf1fFk2hK5KThBrUp1wx/Eingangsbestaetigung_Buergermeisterin.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZZL-8-yoBKpwtpZBCLfnep-dOf1fFk2hK5KThBrUp1wx/Eingangsbestaetigung_Buergermeisterin.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    },
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/file/2-8039",
+      "type": "https://schema.oparl.org/1.1/File",
+      "body": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1",
+      "name": "Antrag (Antrag_CDU_Antrag_Überarbeitung des Haushaltsentwurfes)",
+      "mimeType": "application/pdf",
+      "date": "2026-12-15",
+      "accessUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/UGhVM0hpd2NXNFdFcExjZQalOw3iNw_mwW3BkEhv1a8m1GNqbh3zVifvLS3YDZqA/Antrag_CDU_Antrag_Ueberarbeitung_des_Haushaltsentwurfes.pdf",
+      "downloadUrl": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/files/download/UGhVM0hpd2NXNFdFcExjZQalOw3iNw_mwW3BkEhv1a8m1GNqbh3zVifvLS3YDZqA/Antrag_CDU_Antrag_Ueberarbeitung_des_Haushaltsentwurfes.pdf",
+      "created": "2026-11-19T19:00:01+01:00",
+      "modified": "2026-11-19T19:00:01+01:00"
+    }
+  ],
+  "consultation": [
+    {
+      "id": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/consultation/9025",
+      "type": "https://schema.oparl.org/1.1/Consultation",
+      "agendaItem": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/agendaitem/25614",
+      "meeting": "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/meeting/5788",
+      "organization": [
+        "https://nordstemmen.ratsinfomanagement.net/webservice/oparl/v1.1/body/1/organization/1-1"
+      ],
+      "created": "2026-11-19T15:35:49+01:00",
+      "modified": "2026-11-19T15:35:49+01:00"
+    }
+  ],
+  "modified": "2026-11-19T19:00:01+01:00"
+}
